@@ -31,5 +31,6 @@ We are seeking community feedback **(link)** on the value of the errata process 
 The current version is [here](https://www.opencompute.org/documents/ocp-terminology-guidelines-for-inclusion-and-openness). 
 Please review the [WIP](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Terminology/OCP_Terminology_Guidelines.md) version and provide feedback by filing an issue.
 - We've a start on proposed guidelines for specifications. 
-The current version is [here]().
+The current [Base Template](https://github.com/opencomputeproject/OCP-Public/raw/refs/heads/main/Contribution%20Templates/2024%20OCP%20Base%20Specification%20Template%20v1-6.docx).
 https://github.com/opencomputeproject/ocp-spec-template-process.wiki.git
+The current [naming convention](https://www.opencompute.org/files/Assigned_Name.pdf)
