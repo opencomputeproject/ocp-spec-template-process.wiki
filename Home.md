@@ -35,3 +35,6 @@ Please review the [WIP version](https://github.com/opencomputeproject/ocp-spec-t
 The current [Base Template](https://github.com/opencomputeproject/OCP-Public/raw/refs/heads/main/Contribution/Templates/2024%20OCP%20Base%20Specification%20Template%20v1-6.docx).  
 The current [naming convention](https://www.opencompute.org/files/Assigned_Name.pdf)  
 Please review the [WIP version](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Terminology/OCP_Terminology_Guidelines.md) and provide feedback by filing an issue.
+- **Ongoing work to simplify the template (focused on base @ this point) and de-embed the instructions. Have a look and provide feedback**  
+[base spec template](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_spec_template.md)
+[specification instructions](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/spec_instr.md)
