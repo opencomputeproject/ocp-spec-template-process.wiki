@@ -32,3 +32,4 @@ The current version is [here](https://www.opencompute.org/documents/ocp-terminol
 Please review the [WIP](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Terminology/OCP_Terminology_Guidelines.md) version and provide feedback by filing an issue.
 - We've a start on proposed guidelines for specifications. 
 The current version is [here]().
+https://github.com/opencomputeproject/ocp-spec-template-process.wiki.git
