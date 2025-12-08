@@ -1,1 +1,1 @@
-Welcome to the ocp-spec-template-process wiki!
+WWWelcome to the ocp-spec-template-process wiki!
