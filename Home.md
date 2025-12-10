@@ -1,6 +1,6 @@
-Effort is underway to update/revise the OCP Specification guidelines and template(s) in order to improve quality.
+We are working on revising the OCP Specification guidelines and template(s).
 
-We desire to align on a baseline expectation of quality & detail
+This is the **start** of the journey to align on a baseline expectation of quality & detail. we desire to:
 - Create order within the system
     - Fully articulate the fundamentals
     - Upheld by the community and the submission process
@@ -14,13 +14,12 @@ We desire to align on a baseline expectation of quality & detail
     - Dependencies & adjacencies within the community
     - Educate as well as inform
 
+**We'll use the wiki as a billboard to advertize the proposed changes to the OCP specification process, guidelines, and templates. We need feedback! It is much better to learn and course correct early. An email will be sent on the group.io to alert subscribers to major changes**
 
-**We'll use the wiki as a billboard to advertize the proposed changes to the OCP specification process, guidelines, and templates. An email will be sent on the group.io to alert subscribers to major changes**
+We are using *markdown* to document (github provides preview) and *issues* for feedback. 
+Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdle too high, send an email to russ@opencompute.org and the issue will be filed.  
 
-we are using *markdown* to document and *issues* for feedback. 
-issues should initially be assigned to russw-OCP.  If filing an issue is a hurdle too high, send an email to russ@opencompute.org and he will file the issue.  
-
-Once we formalize the documentation, then we'll figure out the publishing aspect when the time comes...
+Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
 
 ---
 2025/12/xx
