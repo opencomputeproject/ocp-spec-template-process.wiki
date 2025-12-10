@@ -1,6 +1,7 @@
 We are working on revising the OCP Specification guidelines and template(s).
 
-This is the **start** of the journey to align on a baseline expectation of quality & detail. we desire to:
+This is the **start** of the journey to align on a baseline expectation of quality & detail.  
+We desire to:
 - Create order within the system
     - Fully articulate the fundamentals
     - Upheld by the community and the submission process
@@ -14,9 +15,9 @@ This is the **start** of the journey to align on a baseline expectation of quali
     - Dependencies & adjacencies within the community
     - Educate as well as inform
 
-**We'll use the wiki as a billboard to advertize the proposed changes to the OCP specification process, guidelines, and templates. We need feedback! It is much better to learn and course correct early. An email will be sent on the group.io to alert subscribers to major changes**
+**We'll use the wiki as a billboard to advertize the proposed changes to the OCP specification process, guidelines, and templates. We need feedback as we wish to learn and course correct early. An email will be sent on the group.io to alert subscribers to major changes**
 
-We are using *markdown* to document (github provides preview) and *issues* for feedback. 
+We are using *markdown* to document (not rendering but relying on github preview) and *issues* for feedback. 
 Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdle too high, send an email to russ@opencompute.org and the issue will be filed.  
 
 Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
@@ -31,9 +32,10 @@ We are seeking community feedback (please file an issue) on the value of the err
 The current version is [here](https://www.opencompute.org/documents/ocp-terminology-guidelines-for-inclusion-and-openness).  
 Please review the [WIP version](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Terminology/OCP_Terminology_Guidelines.md) and provide feedback by filing an issue.
 - **We've a start on proposed guidelines for specifications and would like to obtain feedback**  
-The current [Base Template](https://github.com/opencomputeproject/OCP-Public/raw/refs/heads/main/Contribution/Templates/2024%20OCP%20Base%20Specification%20Template%20v1-6.docx).  
+The current [Base Template](https://github.com/opencomputeproject/OCP-Public/raw/refs/heads/main/Contribution%20Templates/2024%20OCP%20Base%20Specification%20Template%20v1-6.docx) which has embedded guidelines.  
 The current [naming convention](https://www.opencompute.org/files/Assigned_Name.pdf)  
 Please review the [WIP version](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Proposed-Guidelines.md) and provide feedback by filing an issue.
 - **Ongoing work to simplify the template (focused on base @ this point) and de-embed the instructions. Have a look and provide feedback**  
-[base spec template](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_spec_template.md)  
-[specification instructions](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/spec_instr.md)
+Simplified over current version (link above). 
+[base spec template](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_template.md)  
+[specification instructions](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_instructions.md)
