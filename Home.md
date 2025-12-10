@@ -36,6 +36,6 @@ The current [Base Template](https://github.com/opencomputeproject/OCP-Public/raw
 The current [naming convention](https://www.opencompute.org/files/Assigned_Name.pdf)  
 Please review the [WIP version](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Proposed-Guidelines.md) and provide feedback by filing an issue.
 - **Ongoing work to simplify the template (focused on base @ this point) and de-embed the instructions. Have a look and provide feedback**  
-Simplified over current version (link above). 
+Simplified over current version (link above).  
 [base spec template](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_template.md)  
-[specification instructions](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_instructions.md)
+[base specification instructions](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_instructions.md)
