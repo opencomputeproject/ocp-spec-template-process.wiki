@@ -23,6 +23,9 @@ Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdl
 Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
 
 ---
+2026/01/12
+Added a proposed Trademark section
+
 2026/01/08  
 Versioning reverted back to Major.minor.patch format with clarified guidelines
 
