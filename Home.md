@@ -23,13 +23,13 @@ Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdl
 Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
 
 ---
-2026/01/12
+**2026/01/12**  
 Added a proposed Trademark section
 
-2026/01/08  
+**2026/01/08**  
 Versioning reverted back to Major.minor.patch format with clarified guidelines
 
-2025/12/10
+**2025/12/10**
 - **Suspension of the [Errata](https://github.com/opencomputeproject/OCP-Public/raw/refs/heads/main/ContributionAgreements/OCP-Specification%20Errata%20Template%20v1-1.docx) process while we re-evaluate the need.**  
 The current errata process is intended to allow simple corrections without reissuing the original specification. However, in practice, the three instances where the errata process was used resulted in full specification releases rather than incremental updates.  
 Implementing errata effectively requires clear mechanisms to append change notices to specifications and a defined process to ensure that the “official specification” includes both the original document and any errata. These mechanisms are not in place today.  
