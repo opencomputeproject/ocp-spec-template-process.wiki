@@ -27,7 +27,7 @@ Once we formalize the documentation, then we'll figure out the publishing aspect
 Added a proposed Trademark section
 
 **2026/01/08**  
-Versioning reverted back to Major.minor.patch format with clarified guidelines
+Versioning reverted back to Major.minor.patch format with clarified guidelines. All specifications submitted to the contribution hub must adhere to the M.m.p versioning format.
 
 **2025/12/10**
 - **Suspension of the [Errata](https://github.com/opencomputeproject/OCP-Public/raw/refs/heads/main/ContributionAgreements/OCP-Specification%20Errata%20Template%20v1-1.docx) process while we re-evaluate the need.**  
