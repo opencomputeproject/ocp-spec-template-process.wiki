@@ -23,6 +23,12 @@ Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdl
 Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
 
 ---
+**2026/01/15**  
+The Trademark section has been updated to a combined Copyright/Trademark section.  
+This proposed mandatory section ensures that the specification accurately documents all referenced trademarks and any third-party copyrighted material.  
+[Template](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_template.md#copyright--trademark), [Instructions](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/base_template/base_spec_instructions.md#copyright--trademark), [Guidelines](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Proposed-Guidelines.md#use-of-non-ocp-document-information) 
+
+
 **2026/01/12**  
 Added a proposed Trademark section
 
