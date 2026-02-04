@@ -15,7 +15,7 @@ We desire to:
     - Dependencies & adjacencies within the community
     - Educate as well as inform
 
-**We'll use the wiki as a billboard to advertize the proposed changes to the OCP specification process, guidelines, and templates. We need feedback as we wish to learn and course correct early. An email will be sent on the group.io to alert subscribers to major changes**
+**We'll use the wiki as a billboard to advertize the proposed changes to the OCP specification process, guidelines, and templates. We need feedback as we wish to learn and course correct early. An email will be sent on the [group.io](ocp-spec-template-process@OCP-All.groups.io) to alert subscribers to major changes**
 
 We are using *markdown* to document (not rendering but relying on github preview) and *issues* for feedback. 
 Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdle too high, send an email to russ@opencompute.org and the issue will be filed.  
@@ -23,6 +23,9 @@ Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdl
 Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
 
 ---
+**2026/02/04**  
+Proposed [GitHub guidelines](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Proposed-Guidelines.md#guidelines) to create a framework of expectations. This with an upcoming IT GitHub policy document will provide comprehensive Github use policy. 
+
 **2026/01/15**  
 The Trademark section has been updated to a combined Copyright/Trademark section.  
 This proposed mandatory section ensures that the specification accurately documents all referenced trademarks and any third-party copyrighted material.  
