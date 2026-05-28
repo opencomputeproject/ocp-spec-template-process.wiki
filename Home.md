@@ -23,6 +23,9 @@ Issues should initially be assigned to russw-OCP.  If filing an issue is a hurdl
 Once we formalize the documentation, then we'll figure out the publishing aspects. We are investigating various markdown and LaTex flows which will likely be a separate thread ...
 
 ---
+**2026/05/28**  
+Expanded content (Guidelines, template, instructions) all formatted for rendering flow. Details in [guidelines appendix](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Proposed-Guidelines.md#detailed-change-list).
+
 **2026/02/04**  
 Proposed [GitHub guidelines](https://github.com/opencomputeproject/ocp-spec-template-process/blob/main/Proposed-Guidelines.md#guidelines) to create a framework of expectations. This with an upcoming IT GitHub policy document will provide comprehensive Github use policy. 
 
